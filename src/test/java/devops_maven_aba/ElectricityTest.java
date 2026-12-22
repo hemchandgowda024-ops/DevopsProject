@@ -25,6 +25,16 @@ public class ElectricityTest {
     public void testThirdSlab() {
         assertEquals(800.0, Electricity.calculateBill(250));
     }
+    
+    @Test
+    public void testExactly200Units() {
+        assertEquals(550.0, Electricity.calculateBill(200));
+    }
+
+    @Test
+    public void testExactly300Units() {
+        assertEquals(1050.0, Electricity.calculateBill(300));
+    }
 
     @Test
     public void testAbove300Units() {
